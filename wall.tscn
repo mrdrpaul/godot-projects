@@ -1,0 +1,22 @@
+[gd_scene load_steps=4 format=3 uid="uid://2tkwijrpsa5s"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_oh6kn"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_xxgf6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y4f30"]
+size = Vector2(542, 74)
+
+[node name="Wall" type="StaticBody2D"]
+position = Vector2(324, 346)
+physics_material_override = SubResource("PhysicsMaterial_oh6kn")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(270.25, 36.249996)
+scale = Vector2(541.5, 73.49999)
+texture = SubResource("CanvasTexture_xxgf6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(270, 36)
+shape = SubResource("RectangleShape2D_y4f30")

@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://cxwcrnrg0k7o5"]
+
+[ext_resource type="Texture2D" uid="uid://c5x6h51j0500n" path="res://raft.png" id="1_r3glm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_llxdh"]
+size = Vector2(118, 36)
+
+[node name="Raft" type="RigidBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("1_r3glm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 46)
+shape = SubResource("RectangleShape2D_llxdh")

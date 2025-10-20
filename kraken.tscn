@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://dsjhgclxok3rw"]
+
+[ext_resource type="Texture2D" uid="uid://drifiignpt4bk" path="res://kraken.png" id="1_48n5s"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hpw00"]
+radius = 99.520096
+
+[node name="Kraken" type="RigidBody2D"]
+collision_mask = 0
+gravity_scale = 0.0
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("1_48n5s")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-0.5, 0)
+shape = SubResource("CircleShape2D_hpw00")

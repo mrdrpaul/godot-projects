@@ -1,0 +1,25 @@
+[gd_scene load_steps=4 format=3 uid="uid://bmro0enojmtyp"]
+
+[ext_resource type="Texture2D" uid="uid://b5taplo41v262" path="res://paladinSword.png" id="1_74bdg"]
+[ext_resource type="Script" uid="uid://cvoqtrjjrcpj1" path="res://sword.gd" id="1_e4ynd"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e4ynd"]
+size = Vector2(122.32948, 31)
+
+[node name="Sword" type="RigidBody2D"]
+collision_mask = 0
+gravity_scale = 0.0
+script = ExtResource("1_e4ynd")
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+rotation = 1.5707964
+scale = Vector2(0.14, 0.14)
+texture = ExtResource("1_74bdg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-1.0606616, -0.5000006)
+shape = SubResource("RectangleShape2D_e4ynd")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="draw" from="." to="." method="_on_draw"]

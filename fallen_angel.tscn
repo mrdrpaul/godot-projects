@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://bhronqtu8csi4"]
+
+[ext_resource type="Texture2D" uid="uid://c7e2crq80m2vw" path="res://FallenAngel.png" id="1_qcr3j"]
+[ext_resource type="Texture2D" uid="uid://btsxkl7tnio0t" path="res://Halo.png" id="2_kqlid"]
+
+[node name="FallenAngel" type="Node2D"]
+metadata/_edit_group_ = true
+
+[node name="AngelSprite" type="Sprite2D" parent="."]
+scale = Vector2(0.14, 0.14)
+texture = ExtResource("1_qcr3j")
+
+[node name="HaloSprite" type="Sprite2D" parent="."]
+position = Vector2(5.9999995, -76)
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("2_kqlid")

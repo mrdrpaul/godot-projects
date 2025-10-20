@@ -1,0 +1,20 @@
+[gd_scene load_steps=2 format=3 uid="uid://cwbhmqdqk0880"]
+
+[ext_resource type="Script" uid="uid://cuf0842dtrha0" path="res://hud.gd" id="1_37p78"]
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1_37p78")
+
+[node name="AbilityNotification" type="Label" parent="."]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -332.0
+offset_right = 332.0
+offset_bottom = 179.0
+grow_horizontal = 2
+theme_override_font_sizes/font_size = 64
+text = "
+"
+
+[connection signal="abilityMessage" from="." to="." method="_on_ability_message"]

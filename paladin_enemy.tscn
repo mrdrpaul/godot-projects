@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://bsbcrhehkuwmg"]
+
+[ext_resource type="Texture2D" uid="uid://biq74vuvdpvbn" path="res://PixelPaladin.png" id="1_iv6dm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3sr8q"]
+size = Vector2(39, 46)
+
+[node name="PaladinEnemy" type="Area2D"]
+metadata/_edit_group_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(19.499998, 23)
+scale = Vector2(0.05012853, 0.05111111)
+texture = ExtResource("1_iv6dm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(19.500006, 23)
+shape = SubResource("RectangleShape2D_3sr8q")

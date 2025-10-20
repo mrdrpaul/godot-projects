@@ -1,0 +1,41 @@
+[gd_scene load_steps=9 format=3 uid="uid://binj2slkx3m6v"]
+
+[ext_resource type="Script" uid="uid://cv5j4pw67dhmp" path="res://player.gd" id="1_onrkg"]
+[ext_resource type="PackedScene" uid="uid://bmro0enojmtyp" path="res://sword.tscn" id="2_i3pqv"]
+[ext_resource type="PackedScene" uid="uid://b7egm256inbi2" path="res://cannon_ball.tscn" id="3_1jxqw"]
+[ext_resource type="Texture2D" uid="uid://c5x6h51j0500n" path="res://raft.png" id="3_2hs0m"]
+[ext_resource type="Texture2D" uid="uid://dnt4afu5bmt5m" path="res://pirate.png" id="3_hqtel"]
+[ext_resource type="PackedScene" uid="uid://cwbhmqdqk0880" path="res://hud.tscn" id="4_hqtel"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1jxqw"]
+size = Vector2(133, 27)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_onrkg"]
+size = Vector2(54, 62)
+
+[node name="Player" type="CharacterBody2D"]
+script = ExtResource("1_onrkg")
+sword_scene = ExtResource("2_i3pqv")
+cannon_ball_scene = ExtResource("3_1jxqw")
+
+[node name="raft" type="Sprite2D" parent="."]
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("3_2hs0m")
+
+[node name="raftCollision" type="CollisionShape2D" parent="."]
+position = Vector2(0, 52)
+shape = SubResource("RectangleShape2D_1jxqw")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(-3.8146973e-05, 8.999962)
+scale = Vector2(0.07, 0.068)
+texture = ExtResource("3_hqtel")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_onrkg")
+
+[node name="HUD" parent="." instance=ExtResource("4_hqtel")]
+
+[connection signal="abilityOne" from="." to="." method="_on_ability_one"]
+[connection signal="abilityTwo" from="." to="." method="_on_ability_two"]
